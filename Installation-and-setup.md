@@ -86,6 +86,11 @@ Once the project is built, you can run the game using one of the following metho
 
 **6.1 Running Locally with Java**<br>
 
+copy the `save.json` file to this directory:
+   ```
+   build/libs
+   ```
+
 Navigate to the build directory:
    ```
    cd build/libs
