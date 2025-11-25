@@ -35,7 +35,7 @@ The following dependencies are required to build and run the project:
 
 **Clone the project repository:**
    ```bash
-   git clone https://github.com/whe128/fight_game.git
+   git clone https://github.com/whe128/fight-game.git
    ```
 <br>
 
