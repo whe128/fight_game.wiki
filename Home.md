@@ -11,11 +11,11 @@ Our game is a text-based adventure where players navigate through the keyboard e
 
 ## Table of Contents
 
-- [Installation and Setup](../Installation-and-setup)
-- [Development Process](../Development-process)
-- [User Stories](../Activity-1-User-Stories)
-- [License](../License)
-- [Solution](../Solution)
+- [Installation and Setup](Installation-and-setup)
+- [Development Process](Development-process)
+- [User Stories](Activity-1-User-Stories)
+- [License](License)
+- [Solution](Solution)
 
 <hr>
 
