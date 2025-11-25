@@ -1,7 +1,6 @@
-Welcome to the fight_game wiki!
+**Welcome to the fight_game wiki!**
 
-
-Welcome to the fight_game wiki page! This is a month-long project aimed at developing a simple text-based adventure game.
+This is a month-long project aimed at developing a simple text-based adventure game.
 
 
 ## Project Summary
